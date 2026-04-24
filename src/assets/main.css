@@ -1,0 +1,17 @@
+@import './base.css';
+
+#app {
+  min-height: 100dvh;
+}
+
+a {
+  text-decoration: none;
+  color: #42b883;
+  transition: color 0.2s ease;
+}
+
+@media (hover: hover) {
+  a:hover {
+    color: #389d70;
+  }
+}
